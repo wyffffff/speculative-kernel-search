@@ -1,0 +1,1089 @@
+[
+ {
+  "task": "L1_86_conv_depthwise_separable_2D.py",
+  "level": 1,
+  "number": 86,
+  "sha256": "cee48ffdb13900385835c6390154a3886bd9ad8b84154ae1d37f0148cd8feabe",
+  "paper_sha256": "cbf9025fc2a1f737656deb4e369071536deb646145c5b3a6a364a77f08b2fdd7",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     64,
+     512,
+     512
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_83_conv_depthwise_2D_square_input_asymmetric_kernel.py",
+  "level": 1,
+  "number": 83,
+  "sha256": "09f5690aceba6d92769440e5a2698a76aec7b1f45d63e3198af5884c4d40ea10",
+  "paper_sha256": "71f104e6fe1fc79edd51bbab86db092ed0f0aa4ff46b492544d364306db3442d",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     64,
+     8,
+     512,
+     512
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_100_HingeLoss.py",
+  "level": 1,
+  "number": 100,
+  "sha256": "8e7ab261247e266e1b765957db04ea6972ac5dc9544607c059848d2417d5d3a1",
+  "paper_sha256": "de13d1f5f60efd191ee58bf43ef9703b1056141f66d2eef2dcff07a360b52067",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     32768,
+     32768
+    ],
+    [
+     32768
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_61_conv_transposed_3D__square_input__square_kernel.py",
+  "level": 1,
+  "number": 61,
+  "sha256": "e60fffd91a6a43eeefb5069f4dd0f2316c7114f5bd3ca5264723b5d0531e9c76",
+  "paper_sha256": "8cdc13f434329065f4508fa0f43efc4c46c2b09a88299d1231b1beded80946de",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     48,
+     64,
+     64,
+     64
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_81_conv_transposed_2D_asymmetric_input_square_kernel___dilated____padded____strided__.py",
+  "level": 1,
+  "number": 81,
+  "sha256": "8f292796522673552a00abd3f89843964ea9e60b06770c4554c9cba602c3499e",
+  "paper_sha256": "7ded3b7f2c6cd58ccb4281ceeac41482b654a40f3697beef1e3886aca5d1b5cf",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     32,
+     64,
+     128
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_45_Average_Pooling_2D.py",
+  "level": 1,
+  "number": 45,
+  "sha256": "3abae4a4776630cc55e066f3878c268e9338b4a936d50a38d8bd62d3bdefe1ba",
+  "paper_sha256": "86bf93182e1dba166e7a920b15db84b3504983c61e8dfc4dcc6769a6be7f4b20",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     64,
+     2048,
+     2048
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_42_Max_Pooling_2D.py",
+  "level": 1,
+  "number": 42,
+  "sha256": "615a5a6d6baa0d13774cc17b305dd0588625e13a829bdef16395f5cd101e06bc",
+  "paper_sha256": "de472d9edd4d1e8f32ff574d0c56ad9e9acd20682ad77250aca367987755aecd",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     32,
+     64,
+     512,
+     512
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_49_Max_reduction_over_a_dimension.py",
+  "level": 1,
+  "number": 49,
+  "sha256": "12982f0f62a711d355a4f037edff6b92581032bec387e5b40f3e0d8c384f9b9f",
+  "paper_sha256": "390f84cd4e1c2bc1130c814618dd540966d3987d8416485272baa655442df7e4",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     4096,
+     4095
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_69_conv_transposed_2D__asymmetric_input__asymmetric_kernel.py",
+  "level": 1,
+  "number": 69,
+  "sha256": "6014891f7ba7a66ef05c012ab98e086b042fc10ec8a2d6af4f89b00f95861095",
+  "paper_sha256": "d8080dc8d25f68b2ef3b5bc2158dd1f37790a0a289c67142292639bfebf4f9cd",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     64,
+     64,
+     128,
+     256
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_66_conv_standard_3D__asymmetric_input__asymmetric_kernel.py",
+  "level": 1,
+  "number": 66,
+  "sha256": "649fc141b68b3cd3fa83cdd3dda9a0e02f0367eb0a8307fe7fbe8b5968a305eb",
+  "paper_sha256": "e526d9eed04447f6037d0e508b10372b48230380fda7295a2d576873a8e218a5",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     3,
+     16,
+     128,
+     128
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_52_Argmin_over_a_dimension.py",
+  "level": 1,
+  "number": 52,
+  "sha256": "e1764caddce33679126f225b4da455a95978be85ccf79a372e3ef549ee35ba8f",
+  "paper_sha256": "092992ece5892cc475249927fb1c6f6c4333aa4b98d6c33fada972e83e2c8f1b",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     4096,
+     4095
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_65_conv_transposed_2D__square_input__asymmetric_kernel.py",
+  "level": 1,
+  "number": 65,
+  "sha256": "5a2f6a47e83931e2c3d1e78cff3f6793415f963308ba0c2eb5c1a27596c3cfde",
+  "paper_sha256": "d9fe97f05fd08e295107af488c37549f1f4ed2ed9bbca493666ede0465f38208",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     64,
+     512,
+     512
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_73_conv_transposed_3D_asymmetric_input_square_kernel__strided_padded__grouped.py",
+  "level": 1,
+  "number": 73,
+  "sha256": "4622db3c59f819c43af8ac286c1e5b52d5464d0a502745688fe07c5cac087a9a",
+  "paper_sha256": "324ae02356627b4394176af0d7d93c99d3dd7557ff9125914d8bba7a0b7c7cee",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     4,
+     32,
+     32,
+     64,
+     128
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_55_conv_standard_2D__asymmetric_input__square_kernel.py",
+  "level": 1,
+  "number": 55,
+  "sha256": "47145a97c980da1d78d88da5b63d2c6aab9a4b172509f3b3663137865b9485ee",
+  "paper_sha256": "71da31e254b98a2288eb8ff180d10b8e3b7900fc6ba3a7d7f9d4e5d9b1782ebd",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     64,
+     512,
+     1024
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_71_conv_transposed_2D__asymmetric_input__square_kernel.py",
+  "level": 1,
+  "number": 71,
+  "sha256": "02bb0b2e7744eb4c7d6576e135400b03da21efa4b999cef2ab4e5a44f49fd295",
+  "paper_sha256": "a2087b1b1fd68ef8502191e71e3d4dd9ff92f361cba39c269274602d394c8cb7",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     32,
+     512,
+     1024
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_75_conv_transposed_2D_asymmetric_input_asymmetric_kernel_strided__grouped____padded____dilated__.py",
+  "level": 1,
+  "number": 75,
+  "sha256": "1926419776cf1be2030acb76de1e4a78d3cb8b8f172ffa74786bf3947a4c2bca",
+  "paper_sha256": "160b691aa4bb6c9440773211dc32c63776b06ce52230229a32560c4404edd6c1",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     32,
+     128,
+     256
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_77_conv_transposed_3D_square_input_square_kernel___padded____dilated____strided__.py",
+  "level": 1,
+  "number": 77,
+  "sha256": "a16f0026c2249c9f6e3a151fbf3b42db29dd17640a0ef9f001cbd1d09d5f9444",
+  "paper_sha256": "8fdff4e73dbaef0053e739924c9c348c0747dd532ac1d576425bf33ee726231c",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     32,
+     16,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_57_conv_transposed_2D__square_input__square_kernel.py",
+  "level": 1,
+  "number": 57,
+  "sha256": "9e84df45806e4fa36bef9b8ef98f255d86470ff81735e9ee98d2c721634fde52",
+  "paper_sha256": "9ee9036787d578da797c3719b7f3014a397bebbcca69b3117caf368f7c4d9c2d",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     64,
+     1024,
+     1024
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_44_Average_Pooling_1D.py",
+  "level": 1,
+  "number": 44,
+  "sha256": "2c55c057fff2439d7bf30ad1cd33b9e72da6b9996cfc2f2bbde981e114a5b774",
+  "paper_sha256": "f518fa2c63acce31e8316143a7f4f4dbaa850304f9bab5dc5394cf5a0d11c6f5",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     64,
+     128,
+     65536
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_8_Matmul_with_irregular_shapes_.py",
+  "level": 1,
+  "number": 8,
+  "sha256": "717f98e135d8c11b5005bd869b36843960de2c06151beb3d7dd6a760a987223c",
+  "paper_sha256": "c882998a032f17ca3b0a3990fb51a2ed5aacebe565a821e524e4927327b543fb",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8205,
+     2949
+    ],
+    [
+     2949,
+     5921
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_70_conv_transposed_3D__asymmetric_input__square_kernel.py",
+  "level": 1,
+  "number": 70,
+  "sha256": "8b56475485149dc43e7475f12434b687dbd9f05fa10738cf7595337aff7adff3",
+  "paper_sha256": "f540e5c6b8a17a020f582eb87b5209b0658c59bfda35b15bb9f175fe1b1d1dc6",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     48,
+     96,
+     96,
+     96
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_40_LayerNorm.py",
+  "level": 1,
+  "number": 40,
+  "sha256": "8d975d7cee6946513dcfb6ba84c971e53a890f9d9c6f0a4fb828904941f25975",
+  "paper_sha256": "a6bacd9bb9dbf1cfd60714bdaa32d97c97fa5f58b831d9014b7eb720e933d4a0",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     64,
+     256,
+     256
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_88_MinGPTNewGelu.py",
+  "level": 1,
+  "number": 88,
+  "sha256": "4c715023579e2edc7d7af2a6799ea6cb9ef1b9278670cfbe2d0e61d111003c4f",
+  "paper_sha256": "4cf1c9f95c4f1c5bf1cb68de33e504cd1aca340dd52618c11dae7c31afec5a3f",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8192,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_99_TripletMarginLoss.py",
+  "level": 1,
+  "number": 99,
+  "sha256": "07fce40303b9ba5fdc3e5b6ae61c35ed47ac291e9e0f4e62c21a8ba2763cea0c",
+  "paper_sha256": "8bbb9b60316cd059c02c6aa87f264be782dee0725c271fe74885f37a3b80ba38",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     32768,
+     8192
+    ],
+    [
+     32768,
+     8192
+    ],
+    [
+     32768,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_58_conv_transposed_3D__asymmetric_input__asymmetric_kernel.py",
+  "level": 1,
+  "number": 58,
+  "sha256": "1673075fe1a9d3fa00f625f0059011c9aa7aa864d8030311673dab91fb9b3564",
+  "paper_sha256": "b6561252235d5ca65973eec454f6e912307779689d99e414e572a3379447dd5e",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     32,
+     16,
+     32,
+     64
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_78_conv_transposed_2D_asymmetric_input_asymmetric_kernel___padded__.py",
+  "level": 1,
+  "number": 78,
+  "sha256": "0044003d489f732f5679fe7ea162d4a8a10a647503d097826b53fc3e255a8a51",
+  "paper_sha256": "1f29e31ad303eca7703570d5351f724fa840c14ffb797319676f42af83aa53a7",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     32,
+     512,
+     1024
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_72_conv_transposed_3D_asymmetric_input_asymmetric_kernel___strided_padded_grouped_.py",
+  "level": 1,
+  "number": 72,
+  "sha256": "e157db716a0915aa5ce7a23dc4c4b249e856cba1980cfd21c335630577382dc1",
+  "paper_sha256": "d3c700977501d48475424ed7b77c38ff63afaf082028a2e59c2528efbbb25347",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     32,
+     12,
+     24,
+     48
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_67_conv_standard_1D.py",
+  "level": 1,
+  "number": 67,
+  "sha256": "d0ddb9f06cbe48f3930a31062b12514fb23eb9bb23500160f1085f795044b205",
+  "paper_sha256": "d8ac29f9625e77597cab9e3213e6eadf3dfcaff6674ededda61e87e65c2c93cf",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     32,
+     64,
+     131072
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_74_conv_transposed_1D_dilated.py",
+  "level": 1,
+  "number": 74,
+  "sha256": "25c5106ef9f520916e0d8e778aad984fc6e88008951f0c9458f90dec80976e5e",
+  "paper_sha256": "0eaaa89791a5aa301db03b4a646e9295b0f3882fbf18df86509851b3b97ed375",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     32,
+     32,
+     131072
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L1_11_4D_tensor_matrix_multiplication.py",
+  "level": 1,
+  "number": 11,
+  "sha256": "f4e0b2e7721b68c8cf3d7109ae24690b0761eb01c79601f4330bbeffe8471bc8",
+  "paper_sha256": "39d009270f5c5371782196d2a4d12f011b3913f272f6db2a2e49fcf3ada6808a",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     8,
+     256,
+     512,
+     256
+    ],
+    [
+     256,
+     768
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_65_Conv2d_AvgPool_Sigmoid_Sum.py",
+  "level": 2,
+  "number": 65,
+  "sha256": "7bd02c41c99f336d8515c06cd299fcd95dcc575f3aa1114b4de84b81cadbe7d4",
+  "paper_sha256": "2af7c7da7144c8d525662b4a0b7fe16f052931cd4e73e0fbaa251e234fe5948d",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     8,
+     384,
+     384
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_64_Gemm_LogSumExp_LeakyReLU_LeakyReLU_GELU_GELU.py",
+  "level": 2,
+  "number": 64,
+  "sha256": "3cb78d4eb7f710768b801f0081fef85a5fb5f119a3e49a00ad97bf4baea33a83",
+  "paper_sha256": "d242a57381204fd6d942f934bf3afb6318fd370dd24b35696961549bd039112c",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     1024,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_55_Matmul_MaxPool_Sum_Scale.py",
+  "level": 2,
+  "number": 55,
+  "sha256": "ef3a425677ff103d6080f3f3eddf89cee25f5b54cfa13777de51bc0ab39b41e6",
+  "paper_sha256": "db52a0129d9f5684097f623275df529ad6e5f99fbf3cf100f78c65ff19c738d1",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     32768
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_13_ConvTranspose3d_Mean_Add_Softmax_Tanh_Scaling.py",
+  "level": 2,
+  "number": 13,
+  "sha256": "f33a027962c4ffa7b73bc48fe1e26e38d878c21b084e0c2a0a94c0bc290bd4f3",
+  "paper_sha256": "597dfc46ee90b2ca3eeb590474710cf57671b3c9b0ecaf9f6f9fe60a6b6e41de",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     16,
+     32,
+     128,
+     128
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_17_Conv2d_InstanceNorm_Divide.py",
+  "level": 2,
+  "number": 17,
+  "sha256": "bf60129922d425401714b89cf7568b2b6a793ab4303273b24d1d00ed41ed3565",
+  "paper_sha256": "893f5562f63fc01fe0f4c0e665196d76b3c2c1cb951e36a4af8843f4b5f5955c",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     64,
+     128,
+     128
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_59_Matmul_Swish_Scaling.py",
+  "level": 2,
+  "number": 59,
+  "sha256": "af4bfb47631eb3eee01055c0ae090e7452edacb0aa35fa40d117de2675bc2720",
+  "paper_sha256": "0f084028ed62a150501c8142109e85d8911337ddcc320d59cd756fa0f63c0b13",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     32768
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_37_Matmul_Swish_Sum_GroupNorm.py",
+  "level": 2,
+  "number": 37,
+  "sha256": "fe2e8dc5418f1549cb3b6e34535b6f3dee0fc37ecce1b6be19a57ed8733156d4",
+  "paper_sha256": "73e794189b690984c0193c82a3ab68d9f9fb7c9ca1c6136c345a009753d66fec",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     32768,
+     1024
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_93_ConvTranspose2d_Add_Min_GELU_Multiply.py",
+  "level": 2,
+  "number": 93,
+  "sha256": "3f9c3e542afa320508390c00b28bb407b3999caa919a5885bbd03e2c8f1df547",
+  "paper_sha256": "b881f4eebc322829f1821bb6cf4264e77aed914304f9d7590d3b38c419034401",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     64,
+     64,
+     64
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_97_Matmul_BatchNorm_BiasAdd_Divide_Swish.py",
+  "level": 2,
+  "number": 97,
+  "sha256": "49ed9c680b1764ddc4b7dfe42a328923ab5b6685afd7dfa702c0587d1cb59685",
+  "paper_sha256": "7f102ce1a1351c76367ded36a3ff106cbfc5bd28a719130742ab38f8de7b16da",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     1024,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_58_ConvTranspose3d_LogSumExp_HardSwish_Subtract_Clamp.py",
+  "level": 2,
+  "number": 58,
+  "sha256": "d89693a52be9080caf580e0a21691a19d1cf9ef44c31a9466b6df97178ac9c21",
+  "paper_sha256": "37fae5803906419ca38992faf0f13f64d3a32f853022d0c07ece52219f05f698",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     3,
+     16,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_25_Conv2d_Min_Tanh_Tanh.py",
+  "level": 2,
+  "number": 25,
+  "sha256": "15e3e645a6012d772f1197e988d8a0ea4f191ad2459229fecdbe3f1d9ae344b3",
+  "paper_sha256": "be81cc98a52404a879e96e94fd481b44cd057306fbb58dd5a2f89b2b5baf91f7",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     16,
+     256,
+     256
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_18_Matmul_Sum_Max_AvgPool_LogSumExp_LogSumExp.py",
+  "level": 2,
+  "number": 18,
+  "sha256": "0a7391a12a0c88164045b68580b57f51efee843465aa0060d86fbb5f00f65861",
+  "paper_sha256": "9b4a8a432ca9e4614eb96f11c82d4c0726ae6702bb86d98abc6065a47b66eace",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     1024,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_24_Conv3d_Min_Softmax.py",
+  "level": 2,
+  "number": 24,
+  "sha256": "1aad5ff832f3cd5ec353df0d9c040daea4fcddd1bcd6391189a81b94e3fba19a",
+  "paper_sha256": "f7a2f1506e91b620b3ea1b49d0963a307c6d7b57dffa7d7e4d9a063affebb75e",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     3,
+     24,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_42_ConvTranspose2d_GlobalAvgPool_BiasAdd_LogSumExp_Sum_Multiply.py",
+  "level": 2,
+  "number": 42,
+  "sha256": "0eeb1e46e5bacfed11e5bfddffe6f4fdfd981332e0fb56c4e67b219d6faba3a6",
+  "paper_sha256": "3639e76b29df12e805e415ebe165c482d0c28992e58fd931b564576c3fb677a2",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     64,
+     512,
+     512
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_94_Gemm_BiasAdd_Hardtanh_Mish_GroupNorm.py",
+  "level": 2,
+  "number": 94,
+  "sha256": "649fe2a6aaefeffcd6209c6afb873586c35751756585a9c1a7ab2a11a546c8d3",
+  "paper_sha256": "997fdfad7b5e43523551de7c06e0b0b3778231deab49b6ec486d8bede09d698d",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     1024,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_11_ConvTranspose2d_BatchNorm_Tanh_MaxPool_GroupNorm.py",
+  "level": 2,
+  "number": 11,
+  "sha256": "e10fa44d0dbc6f6d9b7fff411dae2730502c2b15236d9ec1097e7deff37f1981",
+  "paper_sha256": "49734b81843c897feb6017786144358492c161a3f30880b2799bc698175d62fb",
+  "paper": false,
+  "case_shapes": [
+   [
+    [
+     512,
+     64,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_89_ConvTranspose3d_MaxPool_Softmax_Subtract_Swish_Max.py",
+  "level": 2,
+  "number": 89,
+  "sha256": "300030609984e750550fcf6b263c5fe8bba73389cb644cd48085c30be109b0df",
+  "paper_sha256": "0f525110f0da29de873917f4e8945faf746f4a6bb6fa3743edfa823fee577544",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     3,
+     16,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_19_ConvTranspose2d_GELU_GroupNorm.py",
+  "level": 2,
+  "number": 19,
+  "sha256": "b7b68e7498c80dfe9491981ef97feb07aa684ce7229943d2cc701fdb83fb509c",
+  "paper_sha256": "55d0d539a60a613ea2364fe9c6d07eb65431f62e0d5d45678af785bc9a54fbd2",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     64,
+     256,
+     256
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_30_Gemm_GroupNorm_Hardtanh.py",
+  "level": 2,
+  "number": 30,
+  "sha256": "461335ed064d25b193afd8cee6645eb12b37540ce15baa5170f3d61b765d2a90",
+  "paper_sha256": "b396c4cc1e52f84bfe94e046a41a4996eb22500887ed550aff07ae62cd81b683",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     1024,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_98_Matmul_AvgPool_GELU_Scale_Max.py",
+  "level": 2,
+  "number": 98,
+  "sha256": "8e5df29ff246f69cde03ab21ab53c706d58cd082014184641332cbb157607eb7",
+  "paper_sha256": "9da3bfe9f65175e37750ab1b30e906735df6425e9ff9f3edbdc8c84e6aa62d7d",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     1024,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_85_Conv2d_GroupNorm_Scale_MaxPool_Clamp.py",
+  "level": 2,
+  "number": 85,
+  "sha256": "ba63b5b156a347f2f92a607c4a612e2bb1963dbcb9e7f04b3e4f0cb4a294fff3",
+  "paper_sha256": "6782b382e462c6ddef3503d42b892205ddb40720ac8d7bbce1a31e2aa5697ae5",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     8,
+     128,
+     128
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_26_ConvTranspose3d_Add_HardSwish.py",
+  "level": 2,
+  "number": 26,
+  "sha256": "807660889baed4d0c4abade85efaec7f9c1c0c2897b812a281c6f8d0d3748852",
+  "paper_sha256": "927a497b0b5325790ec2b21468753b918c1fafc581674ff1cd6aecadc5213467",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     32,
+     16,
+     16,
+     16
+    ],
+    [
+     128,
+     64,
+     32,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_79_Conv3d_Multiply_InstanceNorm_Clamp_Multiply_Max.py",
+  "level": 2,
+  "number": 79,
+  "sha256": "9355597767e42b73adda3ce5f8d60d70a4d8cd823438b782c88b1270d91a3e2d",
+  "paper_sha256": "8ae29a71424f177f6dd519d5413e995765cd49f2e936c9a4bb855884af9e0d00",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     3,
+     16,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_90_Conv3d_LeakyReLU_Sum_Clamp_GELU.py",
+  "level": 2,
+  "number": 90,
+  "sha256": "bd2eaa246f1176ad3bfb887b2ca27666f2f801a648cd4ffe5cf6aae49278dcb2",
+  "paper_sha256": "0366b1401af11d622b9c482f947775d8e0d336f9460e42bdcbb87162548e9642",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     8,
+     16,
+     64,
+     64
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_33_Gemm_Scale_BatchNorm.py",
+  "level": 2,
+  "number": 33,
+  "sha256": "50f77c555d65b3cfc908bce9ee4e13fdf2f1ee82f5bbb3c34d9e544e92b1509b",
+  "paper_sha256": "0a86c25949c2597a2566e3b7490b87a885f7847702b9cc844b91b2c9bdfb39e1",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     1024,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_81_Gemm_Swish_Divide_Clamp_Tanh_Clamp.py",
+  "level": 2,
+  "number": 81,
+  "sha256": "291d748f061f23d3bf97e012c69cf321cb8821159cce45e403af7cfaee7f14ed",
+  "paper_sha256": "86a00f48594ea2af897fb79c5692979f8e6d67a43c1cc80b19bd97bbcd69c81a",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     1024,
+     8192
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_46_Conv2d_Subtract_Tanh_Subtract_AvgPool.py",
+  "level": 2,
+  "number": 46,
+  "sha256": "b52e744528e32863da06d5a713a9932fc51798c93ee252b57fbde10d769bc0ce",
+  "paper_sha256": "610ac15dcd2e118c39a49ef2b262ef05877799588f7c0f2b52136bdd9de5dab8",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     64,
+     128,
+     128
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_20_ConvTranspose3d_Sum_ResidualAdd_Multiply_ResidualAdd.py",
+  "level": 2,
+  "number": 20,
+  "sha256": "d5977ca8e549aac43aa5b4fd78dcbfc11784961891668ed5008fb0978d3e4a61",
+  "paper_sha256": "3499654a1e8c88e8996d696634ab9d2f6ace566be83f2d52b328ec5ec90bc220",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     16,
+     32,
+     16,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_23_Conv3d_GroupNorm_Mean.py",
+  "level": 2,
+  "number": 23,
+  "sha256": "9677116401cf1ec4ac00eb19cb6f08762d63b87b137e6ed10f2c8ec3741310fb",
+  "paper_sha256": "34d9929468eb47cd4bf3b2604fba71d1d8c8f9066685e8204a45072370225bd5",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     3,
+     24,
+     32,
+     32
+    ]
+   ]
+  ]
+ },
+ {
+  "task": "L2_91_ConvTranspose2d_Softmax_BiasAdd_Scaling_Sigmoid.py",
+  "level": 2,
+  "number": 91,
+  "sha256": "3b571801aec40ec4214ffd9ae7dc4a099560a6bc35564c792280331951023c71",
+  "paper_sha256": "3c7c86661ef3791bd4d91121774b224469e3ee7b9c56e70e73f16c7dd16f158a",
+  "paper": true,
+  "case_shapes": [
+   [
+    [
+     128,
+     64,
+     64,
+     64
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+{
+  "gepa": {
+    "url": "https://github.com/gepa-ai/gepa.git",
+    "commit": "ce5b0d6e3d6af6c6dbec6de2c54536bbb961d309",
+    "tree": "a596ad918f0cfedc7f9b108269685f7039d4ed9a",
+    "files": {
+      "src/gepa/api.py": "bb984286a4dcd9b873860fba5544f6136fa1541f13b3d6ad3064df07c6a5379b",
+      "src/gepa/core/engine.py": "96779c98be8568eeb3899044cb37b0fb87d07a91af2979403dff2a7b6eeba365"
+    }
+  },
+  "kernelfoundry": {
+    "url": "https://github.com/isl-org/kernelfoundry.git",
+    "commit": "93ee9227068a9fed379c0e3bff9a7570a87b77db",
+    "tree": "30e89482ccbc0c71fd2a574eaf1c86a78fc92f4d",
+    "files": {
+      "kernelfoundry/algorithm/controller.py": "e1eb2bf8058a53a6646f393ff2732a0e68f5158afeeae8496c73978062a6e67d",
+      "kernelfoundry/configs/experiment/paper_cuda_aicudaengineer_l2.yaml": "6da38d9051274b9032d8109e6dff273fb2290cc464c98b44ab8bc427a71d97b4"
+    }
+  },
+  "skydiscover": {
+    "url": "https://github.com/skydiscover-ai/skydiscover.git",
+    "commit": "0d932b690670a7e544388ad362e9876c8bd256a0",
+    "tree": "c0029a2e681d29a668ba678bcd704e2140e7a19e",
+    "files": {
+      "skydiscover/optimize/search/evox/controller.py": "6501d1d2ca2e643067dbb0947e0f40a3b10a50a6628ce8fb1b7046da7116c5d8",
+      "skydiscover/optimize/configs/evox.yaml": "227dfdcedb743bd1eb04d4eb9422e2591c2674e9d0ecd80a37fde2f3834c021f"
+    }
+  },
+  "kernelbench": {
+    "url": "https://github.com/ScalingIntelligence/KernelBench.git",
+    "commit": "423217d9fda91e0c2d67e4a43bf62f96f6d104f1",
+    "files": {
+      "src/kernelbench/eval.py": "b42ce1268ec64ee7274db307ab98945c1e868792b54689554014b28c41787ee6",
+      "src/kernelbench/timing.py": "eaabdad5dd042cfaac7159713b5f0c17a9244e65622b504eb3ca909d780854c5",
+      "src/kernelbench/kernel_static_checker.py": "2fcfd82082d36d49ce00e26d78d43847f090d699eb5ddc8db7afe1acb9646565",
+      "src/kernelbench/score.py": "1154098fad9bee20cd3de6a946e61feb3f08dc3f56356358f57e24678edf8a84"
+    }
+  },
+  "kernelband": {
+    "url": "https://github.com/TongmingLAIC/KernelBand.git",
+    "commit": "89dbcb25a3ead1c527d3726ec5efa86a26d4505c",
+    "files": {
+      "kernelband/agents/optim_agent.py": "520d72ec27532d9c1fb0bb824d9f689776bf72e3d4f8f4fba9c356f27712b97f",
+      "kernelband/pruning/ncu_profiler.py": "3c5ff54ecb1eb73b554da3c25aa7e031b4bfe7a7c6225223a7e01e4c759a7c56",
+      "kernelband/mab/features.py": "3fa1cf3c785a72b91368383518b9d1bd774411a7f0f17094b92a8e5ea88cc943",
+      "data/TritonBench/data/train_crawl.json": "199253c4222a14c0177d1bdd7414e12e5278934822f2b72677d50047eb9f43ce"
+    }
+  },
+  "ksearch": {
+    "url": "https://github.com/caoshiyi/K-Search.git",
+    "commit": "53c8fab9a5e8fab2c86610d24fbec5067f90e115",
+    "files": {
+      "k_search/kernel_generators/kernel_generator_world_model.py": "022a9381cd31e8429e2d4fa0486fd94fc806ca5a331e710991f84e6d82b79723",
+      "k_search/kernel_generators/world_model_manager.py": "b94992e7bdd5f9f5775cb3119d872f0a91f904214aa297b9197a57ae022805a5",
+      "k_search/tasks/kernelbench_task.py": "a69412c8d4b5d86ab5e25aeb7d3184f1ce8fee4c06218a592ec7c3cf975d8e51"
+    }
+  }
+}

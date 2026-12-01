@@ -1,0 +1,10 @@
+mab_config:
+  ucb_c: 2.0
+  cluster_K: 3
+  cluster_tau: 10
+  within_cluster_temperature: 1.0
+  ncu_enabled: true
+  theta_sat:
+    sm: 75.0
+    dram: 75.0
+    l2: 75.0
