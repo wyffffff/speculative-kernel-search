@@ -12,7 +12,7 @@ Two edits can accelerate a kernel together even when the first edit alone slows 
 
 ## Method
 
-[![SKS search loop showing action selection, GPU evaluation of the main implementation, and competition for the next slot](figures/method.png)](figures/method.pdf)
+[![SKS selects one action and tests Main first. A correct speedup updates the incumbent, and an eligible Backup competes for a later evaluation slot.](figures/method.png)](figures/method.pdf)
 
 1. **Select an action.** Starting from the fastest correct program seen so far, the model proposes two composite edits, a local refinement, and an alternative design. The controller ranks them using predicted gains and observed outcomes. When a proposal can leave a backup, the controller also considers what testing it later could gain over the best direct action. With one slot left, this prospective bonus is zero.
 2. **Construct the implementation.** For a composite proposal, the model marks edits as core or extra in a single patch. Applying all edits produces the main program. For example, if the proposal designates `A+C` as the core of `A+B+C`, the controller can reconstruct `A+C` from the same parent. A proposal can also specify replay on an eligible ancestor or omit the backup. Local refinement and alternative design produce a single candidate.
