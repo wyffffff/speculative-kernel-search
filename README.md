@@ -1,22 +1,40 @@
-# Speculative Kernel Search (SKS)
+# SKS: Speculative Kernel Search with Budget-Aware Backup Selection
 
-Speculative Kernel Search allocates a fixed budget of GPU evaluations. A single proposal can produce a **main implementation** that applies a set of edits and an **executable backup** that retains the proposed core. SKS tests the main implementation first. If it misses its target, the backup can compete for a later evaluation slot.
+**Yifan Wu** · [Paper (PDF)](paper/SKS-preprint.pdf) · [LaTeX source (ZIP)](paper/SKS-arXiv-source.zip)
+
+Speculative Kernel Search (SKS) optimizes GPU kernels under a limited number of candidate evaluations. A single generation call can produce a complete implementation (**Main**) and identify a core set of edits from which SKS reconstructs an independently testable **Backup**. SKS evaluates Main first. When choosing a composite proposal, the controller accounts for both Main's expected gain and the value of having the Backup available for a later slot.
 
 ## Motivation
 
-Two edits can accelerate a kernel together even when the first edit alone slows it down. A greedy search that accepts only immediate improvements can miss that combination. Trying the combination directly creates a different problem. If it fails, its measured runtime tells us little about the performance of a smaller subset. SKS keeps such a subset executable so the search can test it later when it is worth a slot.
+A search that accepts only immediate speedups can discard an edit before a later edit makes it useful. Testing several edits together captures their joint effect, but the combined timing can hide a useful subset. In a KernelFoundry trace on KernelBench L2-58, increasing both the spatial tile size and the warp count raised latency from **1.748 ms** to **1.778 ms**. Increasing only the tile size reduced latency to **1.168 ms**, a **1.50×** speedup over the parent and **1.52×** over the full composite.
 
-[![Edit granularity in existing search trajectories, a rejected intermediate edit, and an untested subset of a composite edit](figures/motivation.png)](figures/motivation.pdf)
+[![Edit granularity across seven methods, two limits of edit-by-edit and composite search, and the KernelFoundry L2-58 example](figures/motivation.png)](figures/motivation.pdf)
 
-*Figure 1. Panel (a) summarizes edit granularity in this study's search traces. Panels (b) and (c) illustrate the two failure modes. Best-of-N appears in the trace analysis. The benchmark authors describe repeated sampling in their KernelBench study.* [Ouyang et al., §5.1.1](https://arxiv.org/html/2502.10517v1#S5.SS1.SSS1)
+*Figure 1. The edit-granularity analysis covers 7,628 parent–candidate pairs across seven methods and baselines, including Best-of-N. The right panel shows the tile-only subset in the KernelFoundry trace.* [KernelBench's Best-of-N protocol, §5.1.1](https://arxiv.org/html/2502.10517v1#S5.SS1.SSS1)
 
 ## Method
 
-[![SKS selects one action and tests Main first. A correct speedup updates the incumbent, and an eligible Backup competes for a later evaluation slot.](figures/method.png)](figures/method.pdf)
+[![The SKS search loop, from action selection and the Main test to Backup admission and competition for a later evaluation slot](figures/method.png)](figures/method.pdf)
 
-1. **Select an action.** Starting from the fastest correct program seen so far, the model proposes two composite edits, a local refinement, and an alternative design. The controller ranks them using predicted gains and observed outcomes. When a proposal can leave a backup, the controller also considers what testing it later could gain over the best direct action. With one slot left, this prospective bonus is zero.
-2. **Construct the implementation.** For a composite proposal, the model marks edits as core or extra in a single patch. Applying all edits produces the main program. For example, if the proposal designates `A+C` as the core of `A+B+C`, the controller can reconstruct `A+C` from the same parent. A proposal can also specify replay on an eligible ancestor or omit the backup. Local refinement and alternative design produce a single candidate.
-3. **Allocate the next evaluation.** Any correct program that runs faster can become the incumbent. If the main program fails or its speedup over the incumbent is below 1.01×, a distinct, successfully reconstructed backup becomes eligible. Testing it uses one candidate slot and requires no further code-generation call. It competes with fresh proposals, including for the last slot.
+1. **Choose an action.** The controller compares composite proposals, a local refinement of the current design, an architectural alternative, and eligible stored backups. Before generating a composite, it estimates what the prospective Backup could add over direct refinement or architectural exploration if Main misses its target. This bonus is zero when only one slot remains.
+2. **Construct Main and Backup.** In the Figure 2 example, edit `A` changes the spatial tile size and `B` changes the warp count. One model response tags `A` as core and `B` as extra. Replaying `A+B` on the parent produces Main. Replaying `A` alone on that same parent produces Backup. A designated core can also contain several mutually dependent edits.
+3. **Test Main and decide what to keep.** A correct Main that beats the incumbent becomes the new incumbent. If Main fails validation or falls below the admission threshold, a successfully reconstructed, distinct, untested Backup becomes eligible for a later slot. Both outcomes can occur when Main improves by less than the threshold. Testing a stored Backup consumes a candidate slot and reuses its saved code.
+
+## Results
+
+Table 1 of the paper compares seven methods on the same **59 KernelBench tasks** with at most **20 candidate slots per task**. Speedups are relative to PyTorch eager on an NVIDIA RTX 4090.
+
+| Method | Geometric mean speedup | Tasks reaching ≥1.05× |
+| --- | ---: | ---: |
+| **SKS** | **2.196×** | **37/59** |
+| Greedy Search | 2.136× | 29/59 |
+| GEPA | 2.133× | 24/59 |
+| K-Search | 2.009× | 29/59 |
+| EvoX | 2.000× | 25/59 |
+| KernelFoundry | 1.871× | 21/59 |
+| KernelBand | 1.811× | 25/59 |
+
+Greedy Search had the highest geometric mean speedup on the Level 2 subset (**3.113×**). Across all tasks, SKS tested **133 backups**. Of these, 75 passed correctness checks and 11 improved the fastest correct kernel found so far. Four tasks first reached the 1.05× target through a Backup.
 
 ## Baselines and attribution
 
