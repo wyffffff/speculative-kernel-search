@@ -1,6 +1,6 @@
 # SKS: Speculative Kernel Search with Budget-Aware Backup Selection
 
-**Yifan Wu** · [Paper (PDF)](paper/SKS-preprint.pdf) · [LaTeX source (ZIP)](paper/SKS-arXiv-source.zip)
+[Paper (PDF)](paper/SKS-preprint.pdf)
 
 Speculative Kernel Search (SKS) optimizes GPU kernels under a limited number of candidate evaluations. A single generation call can produce a complete implementation (**Main**) and identify a core set of edits from which SKS reconstructs an independently testable **Backup**. SKS evaluates Main first. When choosing a composite proposal, the controller accounts for both Main's expected gain and the value of having the Backup available for a later slot.
 
